@@ -1,0 +1,4 @@
+LIBRARY dllDemo
+EXPORTS
+DllProcessAttach @1
+DllProcessDetach @2
